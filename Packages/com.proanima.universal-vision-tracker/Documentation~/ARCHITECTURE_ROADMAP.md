@@ -81,3 +81,16 @@ Configuration is profile-first:
 ## Migration Impact
 
 Scenes must be configured with `VisionPipelineProfile` or `VisionModelProfile`. Removed prototype APIs should not be referenced by new scenes, docs, tests, samples, or adapters.
+
+## Brand and themes
+
+Colours, palettes and themes, fonts, motion and icons of Vision Tracker are defined in ProAnima Brand: https://github.com/ProAnima/proanima-brand (local checkout `../proanima-brand`; the repository is private).
+
+- Product in the brand: `vision-tracker` (Vision Tracker), line SDK, accent `#43D9FF`.
+- Palettes from the brand catalogue (`palettes` in `tokens/tokens.json`): **proanima**; the default is in bold. Modes: dark.
+- In the code on 6 December 2026: one own dark palette in `Runtime/OutputReceivers/VisionDashboardTheme.cs`; nothing is taken from the brand yet.
+- Rule: a colour, palette, font, duration or icon changes in the brand first; this repository then takes the generated files from `dist/`. Do not add a palette or a theme here.
+
+## Product standard
+
+Language, statistics and consent, feedback, recommendations of neighbouring products, purchase and licence, updates, About and settings work the same way in every product of the studio: this is the `standard` group of ProAnima Brand (https://github.com/ProAnima/proanima-brand). The checklist of this product is `../proanima-brand/dist/standard/vision-tracker.md`: the rules by area and the state of the code. Shared setting keys, events and ProAnima Hub routes are in `dist/json/standard.json`, shared strings in `dist/l10n/`. More in `AGENTS.md`, section "Product standard".
