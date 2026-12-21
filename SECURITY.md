@@ -8,7 +8,7 @@ This project is in early productionization. Security fixes are handled on the de
 
 Please report security issues privately to the maintainers instead of opening a public issue.
 
-If private GitHub vulnerability reporting is enabled for the repository, use that channel. Otherwise, contact the ProAnima maintainers directly.
+If private GitHub vulnerability reporting is enabled for the repository (the **Security** tab shows **Report a vulnerability**), use that channel. Otherwise, email `info@proanima.net`.
 
 Please include:
 

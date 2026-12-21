@@ -15,8 +15,9 @@
     "com.proanima.universal-vision-tracker": "0.1.0-preview.1"
   },
   "author": {
-    "name": "ProAnima",
-    "url": "https://github.com/ProAnima"
+    "name": "ProAnima Studio",
+    "email": "info@proanima.net",
+    "url": "https://proanima.net"
   },
   "license": "MIT"
 }

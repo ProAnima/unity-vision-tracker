@@ -45,8 +45,9 @@
     }
   ],
   "author": {
-    "name": "ProAnima",
-    "url": "https://github.com/ProAnima"
+    "name": "ProAnima Studio",
+    "email": "info@proanima.net",
+    "url": "https://proanima.net"
   },
   "license": "MIT"
 }

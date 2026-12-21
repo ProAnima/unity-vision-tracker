@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security report
+    url: https://github.com/ProAnima/unity-vision-tracker/security/policy
+    about: Please report security vulnerabilities privately using the security policy.
+  - name: Support
+    url: https://github.com/ProAnima/unity-vision-tracker/blob/main/SUPPORT.md
+    about: What to include in a question or a bug report.

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Package author is ProAnima Studio (info@proanima.net, https://proanima.net) in every package of the set, as ProAnima Brand writes the publisher.
+
 ## 0.1.0-preview.1
 
 - Moved the production runtime into an embedded UPM package layout.

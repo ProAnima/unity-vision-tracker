@@ -120,7 +120,7 @@ Run PlayMode smoke tests after UI Toolkit, lifecycle, or scene-facing runtime ch
 Important runner note:
 
 - Do not add `-quit`; Unity Test Runner exits itself in this project.
-- If the requested XML is missing, check `C:\Users\Ян\AppData\LocalLow\DefaultCompany\pas-UCT\TestResults.xml`.
+- If the requested XML is missing, check `C:\Users\Ян\AppData\LocalLow\ProAnima Studio\pas-UCT\TestResults.xml`.
 - After asmdef or script import changes, Unity may do a compile-only pass. Re-run tests until the XML count reflects new tests.
 - Remove `Temp\UnityLockfile` only when no Unity process is running.
 
