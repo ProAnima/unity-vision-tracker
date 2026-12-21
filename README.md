@@ -322,8 +322,17 @@ Forks, modifications, commercial usage, and redistribution are allowed. The MIT 
 
 See also [NOTICE.md](NOTICE.md).
 
+## About
+
+Vision Tracker by ProAnima. © 2026 ProAnima Studio. Released under the [MIT License](LICENSE).
+
+- Product page: [proanima.net/en/products/vision-tracker](https://proanima.net/en/products/vision-tracker/)
+- Questions, bugs, and feature requests: [GitHub Issues](https://github.com/ProAnima/unity-vision-tracker/issues), see [SUPPORT.md](SUPPORT.md)
+- Vulnerabilities: report privately as described in [SECURITY.md](SECURITY.md)
+- Contact: info@proanima.net
+
 ## Credits
 
-Created by **ProAnima**.
+Created by **ProAnima Studio**.
 
 This project builds on Unity's modern runtime stack and open model workflows for real-time computer vision inside Unity applications.
